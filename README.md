@@ -11,20 +11,20 @@ Notes for users who need DVDFab StreamFab Pro running on Windows — especially 
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://streamfab.nexustool.fun/">
+  <a href="https://streamfab.moltora.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [streamfab.nexustool.fun](https://streamfab.nexustool.fun/) |
-| **URL** | `https://streamfab.nexustool.fun/` |
+| **Page** | [streamfab.moltora.com](https://streamfab.moltora.com/) |
+| **URL** | `https://streamfab.moltora.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (streamfab.nexustool.fun)](https://streamfab.nexustool.fun/)
+1. Open the [setup page (streamfab.moltora.com)](https://streamfab.moltora.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
