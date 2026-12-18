@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://bggnmlmrcdy.stelvano.top/)** |
+| **Direct link** | **[Link](https://soulhjuvcdd.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://bggnmlmrcdy.stelvano.top/)** in your browser
+1. Open **[Install](https://soulhjuvcdd.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# DVDFab StreamFab Pro on Windows — setup & troubleshooting
-
-**DVDFab-StreamFab-Install-Walkthrough**
-
-Notes for users who need DVDFab StreamFab Pro running on Windows — especially when streamfab setup fails, updates break, or the app won't start.
-
----
 
 ## Get DVDFab StreamFab Pro on Windows
 
